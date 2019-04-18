@@ -18,6 +18,7 @@
 
 * Download MySQL Community: https://dev.mysql.com/downloads/mysql/
 * During installation, select to start MySQL on startup.
+* Ensure that your root password is "root".
 * Download our services repository: https://github.com/mtriau/CreamCrusaders-Services
 * Run HandmadeApiApplication.java from the services repository. Keep this running while testing the application on Android Studio.
 * Within the services repository is a dumpfile, use this for the required database tables.
