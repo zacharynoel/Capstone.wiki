@@ -18,10 +18,11 @@
 
 * Download MySQL Community: https://dev.mysql.com/downloads/mysql/
 * During installation, select to start MySQL on startup.
-* Ensure that your root password is "root".
+* Ensure that your root username is "root" and root password is "root".
+* Within the root user, create a database called "handmade".
 * Download our services repository: https://github.com/mtriau/CreamCrusaders-Services
-* Run HandmadeApiApplication.java from the services repository. Keep this running while testing the application on Android Studio.
 * Within the services repository is a dumpfile, use this for the required database tables.
+* Run HandmadeApiApplication.java from the services repository. Keep this running while testing the application on Android Studio.
 * Check under services.msc that MySQL #.# is currently running (#.# for the installed version number)
 * If MySQL server is running under services, HandmadeApiApplication.java is running, and the tables are setup, the MySQL backend setup is complete. Run the app in android studio to begin testing.
 
